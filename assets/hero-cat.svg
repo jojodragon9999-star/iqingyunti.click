@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500" role="img" aria-label="青云梯云端戴耳机小猫与粉色梯子高清矢量插画">
+  <defs>
+    <!-- 细腻暖黄漫画网点（清晰无糊） -->
+    <pattern id="comicHalftone" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.75" fill="#f3be22" opacity="0.58"/>
+      <circle cx="7.5" cy="7.5" r="1.45" fill="#f3be22" opacity="0.42"/>
+    </pattern>
+
+    <!-- 清晰粉色格纹纸胶带 -->
+    <pattern id="washiGingham" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#ffbcd5"/>
+      <rect width="8" height="16" fill="#ff66a3" opacity="0.52"/>
+      <rect width="16" height="8" fill="#ff66a3" opacity="0.52"/>
+      <rect width="8" height="8" fill="#ffffff" opacity="0.28"/>
+    </pattern>
+
+    <!-- 柔焦腮红渐变 -->
+    <radialGradient id="blushGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff7cae" stop-opacity="0.78"/>
+      <stop offset="65%" stop-color="#ff99c2" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ff99c2" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- 模切贴纸白色描边 + 柔和投影 -->
+    <filter id="stickerCut" x="-14%" y="-14%" width="132%" height="132%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="8.5" result="dilated"/>
+      <feFlood flood-color="#ffffff" result="white"/>
+      <feComposite in="white" in2="dilated" operator="in" result="outline"/>
+      <feDropShadow in="outline" dx="2" dy="6" stdDeviation="4.5" flood-color="#613347" flood-opacity="0.22" result="shadow"/>
+      <feMerge>
+        <feMergeNode in="shadow"/>
+        <feMergeNode in="outline"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <linearGradient id="furCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffef9"/>
+      <stop offset="76%" stop-color="#fff6ec"/>
+      <stop offset="100%" stop-color="#ffe7d6"/>
+    </linearGradient>
+
+    <linearGradient id="cloudCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="66%" stop-color="#fff3ee"/>
+      <stop offset="100%" stop-color="#ffd9e8"/>
+    </linearGradient>
+
+    <linearGradient id="hpPink" x1="0.1" y1="0.08" x2="0.88" y2="0.92">
+      <stop offset="0%" stop-color="#ff7ab5"/>
+      <stop offset="50%" stop-color="#ff3588"/>
+      <stop offset="100%" stop-color="#d41c68"/>
+    </linearGradient>
+
+    <linearGradient id="laptopBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4d0d9"/>
+      <stop offset="60%" stop-color="#bdb8c4"/>
+      <stop offset="100%" stop-color="#a59fae"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. 背景暖黄网点大圆 -->
+  <circle cx="298" cy="236" r="184" fill="#ffeb75"/>
+  <circle cx="298" cy="236" r="184" fill="url(#comicHalftone)"/>
+
+  <!-- 2. 右上角倾斜粉色格纹纸胶带 -->
+  <g transform="translate(362, 74) rotate(21)">
+    <rect x="0" y="0" width="96" height="30" rx="2" fill="url(#washiGingham)" opacity="0.94"/>
+    <path d="M0 3 L4 7 L0 12 L4 17 L0 22 L4 27 L0 30" fill="none" stroke="#fff9eb" stroke-width="2.2"/>
+    <path d="M96 3 L92 7 L96 12 L92 17 L96 22 L92 27 L96 30" fill="none" stroke="#fff9eb" stroke-width="2.2"/>
+  </g>
+
+  <!-- 3. 周边闪光、闪电与元气声波 -->
+  <!-- 四角星群（与原图分布一致） -->
+  <path d="M128 64 Q132 80 147 84 Q132 88 128 104 Q124 88 109 84 Q124 80 128 64 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M432 46 Q435 58 446 61 Q435 64 432 76 Q429 64 418 61 Q429 58 432 46 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M484 74 Q488 88 502 92 Q488 96 484 110 Q480 96 466 92 Q480 88 484 74 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M96 138 Q99 147 108 150 Q99 153 96 162 Q93 153 84 150 Q93 147 96 138 Z" fill="#fffdf6" stroke="#1e1b24" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M78 214 Q82 228 96 232 Q82 236 78 250 Q74 236 60 232 Q74 228 78 214 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M84 344 Q87 356 98 359 Q87 362 84 374 Q81 362 70 359 Q81 356 84 344 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M524 278 Q528 292 542 296 Q528 300 524 314 Q520 300 506 296 Q520 292 524 278 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M510 398 Q513 410 525 413 Q513 416 510 428 Q507 416 495 413 Q507 410 510 398 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- 左右两道漫画闪电 -->
+  <path d="M138 156 L118 195 L136 195 L125 234 L158 184 L139 184 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.8" stroke-linejoin="round"/>
+  <path d="M494 152 L475 192 L492 192 L482 232 L515 182 L496 182 Z" fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.8" stroke-linejoin="round"/>
+
+  <!-- 耳机旁三道元气声波线 -->
+  <g stroke="#1e1b24" stroke-width="3.8" stroke-linecap="round">
+    <path d="M196 124 L182 110"/>
+    <path d="M188 139 L172 133"/>
+    <path d="M189 154 L175 157"/>
+    <path d="M412 152 L426 138"/>
+    <path d="M418 166 L435 161"/>
+    <path d="M418 180 L432 184"/>
+  </g>
+
+  <!-- 4. 主体贴纸组（完整白色模切外边 + 投影） -->
+  <g filter="url(#stickerCut)">
+
+    <!-- 蓬松奶油白云 -->
+    <path d="M136 310
+             C104 314 88 338 96 364
+             C94 392 118 416 156 416
+             C176 432 210 434 234 422
+             C260 442 308 442 336 424
+             C364 436 404 430 422 410
+             C458 410 484 388 480 358
+             C478 334 458 318 434 318
+             C428 294 404 280 378 286
+             C356 266 318 264 292 280
+             C262 266 220 272 200 294
+             C176 286 148 294 136 310 Z"
+          fill="url(#cloudCream)" stroke="#1e1b24" stroke-width="4.4" stroke-linejoin="round"/>
+    <!-- 云朵底部柔和粉晕 -->
+    <path d="M126 382 C142 400 170 406 198 402" fill="none" stroke="#ffcee1" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M244 414 C272 426 306 424 326 410" fill="none" stroke="#ffcee1" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M418 394 C444 394 462 378 464 360" fill="none" stroke="#ffcee1" stroke-width="5.5" stroke-linecap="round"/>
+
+    <!-- 小猫蓬松橘白条纹大尾巴 -->
+    <g>
+      <path d="M338 334
+               C366 336 398 326 412 298
+               C424 272 408 246 382 248
+               C362 250 352 268 344 288
+               C336 304 330 318 338 334 Z"
+            fill="#fff8ee" stroke="#1e1b24" stroke-width="4.4" stroke-linejoin="round"/>
+      <!-- 橘色条纹（柔边曲线，贴合原图蓬松毛感） -->
+      <path d="M372 252 C384 256 396 265 405 278 C410 264 398 250 382 249 Z" fill="#ff9436"/>
+      <path d="M358 272 C374 276 388 286 399 299 L406 287 C396 274 380 264 364 262 Z" fill="#ff9436"/>
+      <path d="M346 294 C362 299 376 308 386 320 L395 310 C384 297 368 288 352 284 Z" fill="#ff9436"/>
+      <!-- 描边盖回保持干脆 -->
+      <path d="M338 334
+               C366 336 398 326 412 298
+               C424 272 408 246 382 248
+               C362 250 352 268 344 288"
+            fill="none" stroke="#1e1b24" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 粉色爱心耳机线（沿云朵顺滑向右，在右侧挽出饱满爱心） -->
+    <g>
+      <path d="M304 312
+               C326 334 364 346 408 338
+               C448 330 482 308 492 280
+               C500 256 482 238 466 246
+               C458 250 455 259 455 264
+               C452 253 442 242 430 248
+               C416 256 424 284 456 308"
+            fill="none" stroke="#1e1b24" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M304 312
+               C326 334 364 346 408 338
+               C448 330 482 308 492 280
+               C500 256 482 238 466 246
+               C458 250 455 259 455 264
+               C452 253 442 242 430 248
+               C416 256 424 284 456 308"
+            fill="none" stroke="#ff4c94" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 小猫圆润毛绒身体 -->
+    <path d="M236 256
+             C222 278 220 318 238 338
+             C258 356 318 356 340 336
+             C354 322 354 284 340 256 Z"
+          fill="url(#furCream)" stroke="#1e1b24" stroke-width="4.4" stroke-linejoin="round"/>
+    <!-- 胸口浅粉毛绒阴影 -->
+    <path d="M254 266 Q262 276 270 268 Q278 276 286 267" fill="none" stroke="#f0c4bc" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- 小猫胖乎乎后脚掌 + 粉红肉垫 -->
+    <g>
+      <g transform="translate(214, 340) rotate(-14)">
+        <ellipse cx="0" cy="0" rx="22" ry="18.5" fill="#fffdf8" stroke="#1e1b24" stroke-width="4.2"/>
+        <ellipse cx="0" cy="4.5" rx="8.5" ry="6.2" fill="#ff94be"/>
+        <circle cx="-9" cy="-5" r="3.4" fill="#ff94be"/>
+        <circle cx="0" cy="-8" r="3.7" fill="#ff94be"/>
+        <circle cx="9" cy="-5" r="3.4" fill="#ff94be"/>
+      </g>
+      <g transform="translate(266, 346) rotate(10)">
+        <ellipse cx="0" cy="0" rx="22" ry="18.5" fill="#fffdf8" stroke="#1e1b24" stroke-width="4.2"/>
+        <ellipse cx="0" cy="4.5" rx="8.5" ry="6.2" fill="#ff94be"/>
+        <circle cx="-9" cy="-5" r="3.4" fill="#ff94be"/>
+        <circle cx="0" cy="-8" r="3.7" fill="#ff94be"/>
+        <circle cx="9" cy="-5" r="3.4" fill="#ff94be"/>
+      </g>
+    </g>
+
+    <!-- 3/4 角度银灰笔记本电脑 -->
+    <g>
+      <!-- 键盘底座 -->
+      <path d="M170 322 L288 322 L318 304 L212 304 Z" fill="#8f8b9c" stroke="#1e1b24" stroke-width="4.2" stroke-linejoin="round"/>
+      <path d="M220 311 L286 311 M212 317 L278 317" stroke="#5f5b6b" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- 笔记本背盖 -->
+      <path d="M136 234 L222 234 C229 234 234 238 236 244 L256 314 C257 319 253 323 248 323 L168 323 C162 323 157 319 155 313 L130 244 C128 238 131 234 136 234 Z"
+            fill="url(#laptopBody)" stroke="#1e1b24" stroke-width="4.4" stroke-linejoin="round"/>
+      <path d="M142 243 L216 243" stroke="#eae7f0" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+      <!-- 背盖居中亮黄大星星 -->
+      <path d="M188 254 L194.5 268 L209 270 L198.5 280.5 L201 295 L188 288 L175 295 L177.5 280.5 L167 270 L181.5 268 Z"
+            fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.6" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 小猫两只小前爪（一起搭在键盘上） -->
+    <g>
+      <path d="M254 296 C247 296 243 302 245 309 C247 315 258 316 267 313 C273 310 273 298 264 296 Z"
+            fill="#fffdf8" stroke="#1e1b24" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M276 287 C268 289 264 299 268 308 C272 315 289 316 300 310 C308 306 308 293 298 287 Z"
+            fill="#fffdf8" stroke="#1e1b24" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M276 304 L276 312 M285 305 L285 312" stroke="#1e1b24" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- 左耳罩（藏在猫脸左侧） -->
+    <g transform="translate(204, 198) rotate(-14)">
+      <ellipse cx="5" cy="0" rx="17" ry="31" fill="#6d647c" stroke="#1e1b24" stroke-width="4.2"/>
+      <ellipse cx="-6" cy="0" rx="17" ry="29" fill="url(#hpPink)" stroke="#1e1b24" stroke-width="4.2"/>
+      <path d="M-12 -14 C-16 -4 -16 6 -12 14" fill="none" stroke="#ffb8d6" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- 饱满亮粉耳机头梁 -->
+    <path d="M212 162 C228 92 366 92 380 178" fill="none" stroke="#1e1b24" stroke-width="25" stroke-linecap="round"/>
+    <path d="M212 162 C228 92 366 92 380 178" fill="none" stroke="url(#hpPink)" stroke-width="16" stroke-linecap="round"/>
+    <path d="M244 123 C276 105 328 106 354 128" fill="none" stroke="#ffb6d8" stroke-width="4.4" stroke-linecap="round"/>
+
+    <!-- 小猫软糯麻薯宽圆头 + 柔和毛绒头顶与脸颊 -->
+    <path d="M218 176
+             C214 148 218 122 230 114
+             C241 110 258 126 268 140
+             C273 132 280 132 284 140
+             C290 130 298 130 303 140
+             C309 133 315 134 319 143
+             C332 128 350 114 360 119
+             C371 126 370 154 362 178
+             C372 190 376 206 371 220
+             C378 224 377 230 368 232
+             C372 238 368 242 358 243
+             C346 264 318 274 284 274
+             C248 274 220 264 210 242
+             C200 240 198 234 205 229
+             C197 224 198 216 208 213
+             C204 200 208 186 218 176 Z"
+          fill="url(#furCream)" stroke="#1e1b24" stroke-width="4.4" stroke-linejoin="round"/>
+
+    <!-- 柔和粉色内耳 -->
+    <path d="M232 129 C228 142 229 156 235 166 L256 152 C248 141 240 132 232 129 Z" fill="#ffa0c6" stroke="#1e1b24" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M356 132 C360 144 358 158 351 168 L332 154 C340 143 348 135 356 132 Z" fill="#ffa0c6" stroke="#1e1b24" stroke-width="2.6" stroke-linejoin="round"/>
+
+    <!-- 右耳 3/4 饱满大耳机耳罩（深灰紫耳垫 + 亮粉高光外壳） -->
+    <g transform="translate(372, 206) rotate(8)">
+      <ellipse cx="-15" cy="0" rx="19" ry="36" fill="#6b617a" stroke="#1e1b24" stroke-width="4.2"/>
+      <ellipse cx="4" cy="0" rx="28" ry="36" fill="url(#hpPink)" stroke="#1e1b24" stroke-width="4.4"/>
+      <ellipse cx="6" cy="0" rx="18" ry="24" fill="none" stroke="#ff96c3" stroke-width="2.4" opacity="0.65"/>
+      <path d="M12 -19 C21 -11 23 2 19 13" fill="none" stroke="#ffffff" stroke-width="4.4" stroke-linecap="round" opacity="0.9"/>
+      <circle cx="15" cy="20" r="2.6" fill="#ffffff" opacity="0.88"/>
+    </g>
+
+    <!-- 歪歪的亮黄星星发卡 -->
+    <path d="M326 140 L332.5 153 L346 155 L336 164.5 L338.5 178 L326 171 L313.5 178 L316 164.5 L306 155 L319.5 153 Z"
+          fill="#ffdf3b" stroke="#1e1b24" stroke-width="3.6" stroke-linejoin="round"/>
+
+    <!-- 1:1 原图同款日系软萌五官（纯黑豆豆眼 + 柔焦粉腮红 + 小斜线 + 小巧 w 嘴） -->
+    <ellipse cx="226" cy="229" rx="17" ry="10.5" fill="url(#blushGlow)"/>
+    <ellipse cx="326" cy="229" rx="17" ry="10.5" fill="url(#blushGlow)"/>
+    <!-- 腮红斜线 -->
+    <g stroke="#f05a96" stroke-width="2.2" stroke-linecap="round" opacity="0.85">
+      <path d="M219 232 L222 226 M225 232 L228 226 M231 232 L234 226"/>
+      <path d="M318 232 L321 226 M324 232 L327 226 M330 232 L333 226"/>
+    </g>
+    <!-- 精致小胡须 -->
+    <g stroke="#1e1b24" stroke-width="2.6" stroke-linecap="round">
+      <path d="M204 221 L192 219"/>
+      <path d="M206 230 L194 233"/>
+      <path d="M340 223 L350 221"/>
+      <path d="M339 232 L349 235"/>
+    </g>
+    <!-- 原图同款纯黑无高光椭圆豆豆眼（日系萌感核心！） -->
+    <ellipse cx="246" cy="216" rx="6.6" ry="9" fill="#1e1b24"/>
+    <ellipse cx="304" cy="216" rx="6.6" ry="9" fill="#1e1b24"/>
+    <!-- 小巧软萌 w 嘴 -->
+    <path d="M264 225 Q269.5 233 275 225.5 Q280.5 233 286 225" fill="none" stroke="#1e1b24" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- 靠在云朵右下方的亮粉小梯子 -->
+    <g transform="translate(366, 344) rotate(-14)">
+      <rect x="10" y="18" width="40" height="9.5" rx="4" fill="#ff74b0" stroke="#1e1b24" stroke-width="3.8"/>
+      <rect x="10" y="46" width="40" height="9.5" rx="4" fill="#ff74b0" stroke="#1e1b24" stroke-width="3.8"/>
+      <rect x="10" y="74" width="40" height="9.5" rx="4" fill="#ff74b0" stroke="#1e1b24" stroke-width="3.8"/>
+      <rect x="0" y="0" width="13.5" height="108" rx="6.75" fill="url(#hpPink)" stroke="#1e1b24" stroke-width="4.2"/>
+      <rect x="46.5" y="0" width="13.5" height="108" rx="6.75" fill="url(#hpPink)" stroke="#1e1b24" stroke-width="4.2"/>
+      <path d="M5 10 L5 96" stroke="#ffb6d5" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M51.5 10 L51.5 96" stroke="#ffb6d5" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+
+  </g>
+</svg>
